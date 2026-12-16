@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Jagannath Temple - Prasad Sevan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🛕 Jagannath Temple</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#booking">Book Ticket</a>
+        <a href="#about">About</a>
+        <a href="#prasad">Our Prasad</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h3>🙏 Jai Jagannath 🙏</h3>
+        <h1>Prasad Sevan</h1>
+        <h2>Online Ticket Booking</h2>
+        <p>Experience the divine blessings of Lord Jagannath.</p>
+        <a href="#booking" class="btn">Book Your Ticket</a>
+    </div>
+</section>
+
+<section class="booking" id="booking">
+    <h2>🎟 Book Prasad Sevan Ticket</h2>
+
+    <form id="bookingForm">
+        <label>Devotee Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Mobile Number</label>
+        <input type="tel" id="mobile" placeholder="10 digit mobile number"
+        pattern="[0-9]{10}" required>
+
+        <label>Select Date</label>
+        <input type="date" id="date" required>
+
+        <label>Select Seva Type</label>
+        <select id="seva" required>
+            <option value="">Choose Prasad</option>
+            <option value="Mahaprasad">Mahaprasad</option>
+            <option value="Khechudi">Khechudi</option>
+            <option value="Poda Pitha">Poda Pitha</option>
+        </select>
+
+        <label>Number of Tickets</label>
+        <input type="number" id="tickets" min="1" max="10" value="1" required>
+
+        <button type="submit">Confirm Booking</button>
+    </form>
+
+    <div id="result"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Prasad Sevan</h2>
+    <p>
+        Shree Jagannath Temple, Puri, Odisha is a sacred place.
+        Devotees receive the blessings of Lord Jagannath
+        through Mahaprasad Sevan.
+    </p>
+</section>
+
+<section class="prasad" id="prasad">
+    <h2>Our Special Prasad</h2>
+
+    <div class="food-container">
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600"
+            alt="Indian food">
+            <h3>Mahaprasad</h3>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
+            alt="Rice food">
+            <h3>Khechudi</h3>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"
+            alt="Indian sweet">
+            <h3>Poda Pitha</h3>
+        </div>
+    </div>
+</section>
+
+<footer id="contact">
+    <h2>🛕 Shree Jagannath Temple</h2>
+    <p>Puri, Odisha, India</p>
+    <p>Jai Jagannath 🙏</p>
+    <p>© 2026 Temple Prasad Sevan Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

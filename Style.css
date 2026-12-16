@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff8ed;
+    color: #3b160d;
+}
+
+header {
+    background: #790018;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc35;
+}
+
+.hero {
+    min-height: 480px;
+    background:
+    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1606293926075-69a00dbfde81?w=1600")
+    center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero-content h3 {
+    font-size: 30px;
+    color: #ffdc45;
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    color: #ffda3e;
+    margin: 15px;
+}
+
+.hero-content h2 {
+    font-size: 35px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #a40020;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #e0a800;
+    color: black;
+}
+
+.booking {
+    max-width: 650px;
+    margin: 45px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #d5bda0;
+}
+
+.booking h2,
+.about h2,
+.prasad h2 {
+    text-align: center;
+    color: #940020;
+    margin-bottom: 25px;
+}
+
+form label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #c9a78d;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+form button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 8px;
+    background: #940020;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #c18a00;
+}
+
+#result {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.ticket {
+    padding: 20px;
+    background: #fff4d9;
+    border: 2px dashed #940020;
+    border-radius: 10px;
+    line-height: 2;
+}
+
+.about {
+    padding: 55px 10%;
+    text-align: center;
+    background: #ffedcf;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.prasad {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.food-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.food-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 4px 12px #d5bda0;
+}
+
+.food-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food-card h3 {
+    color: #940020;
+    padding: 15px;
+}
+
+footer {
+    background: #790018;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+@media(max-width: 700px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-content h2 {
+        font-size: 25px;
+    }
+
+    .booking {
+        margin: 25px 12px;
+    }
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #result, #result * {
+        visibility: visible;
+    }
+
+    #result {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+    }
+
+    #result button {
+        display: none;
+    }
+}
